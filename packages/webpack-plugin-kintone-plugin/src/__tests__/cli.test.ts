@@ -1,21 +1,24 @@
 import { spawnSync } from "child_process";
 import fs from "fs";
-import os from "os";
 import path from "path";
 import { verifyPluginZip, fixtureDir, cleanupJsFiles } from "./helpers";
 
 const pluginZipPath = path.resolve(fixtureDir, "dist", "plugin.zip");
 
 const runWebpack = (config = "webpack.config.js") => {
-  const isWindows = os.platform() === "win32";
-  // Use npx to ensure webpack-cli is found in PATH
+  // Run the webpack bin with the current Node.js instead of npx.
+  // On Windows, npx >= 11.21.2 runs bins through cmd.exe with a quoted name,
+  // which makes pnpm's .cmd shims resolve the wrong path (npm/cli#10344).
   return spawnSync(
-    isWindows ? "npx.cmd" : "npx",
-    ["webpack", "--config", config, "--mode", "production"],
-    {
-      cwd: fixtureDir,
-      shell: isWindows,
-    },
+    process.execPath,
+    [
+      require.resolve("webpack/bin/webpack"),
+      "--config",
+      config,
+      "--mode",
+      "production",
+    ],
+    { cwd: fixtureDir, encoding: "utf-8" },
   );
 };
 
@@ -32,6 +35,7 @@ describe("KintonePlugin", () => {
   it("should be able to create a plugin zip", { timeout: 300000 }, () => {
     const rs = runWebpack();
     expect(rs.error).toBeUndefined();
+    expect(rs.status, `stdout: ${rs.stdout}\nstderr: ${rs.stderr}`).toBe(0);
     verifyPluginZip(pluginZipPath);
   });
 });
