@@ -13,7 +13,7 @@ overrides:
   express: '>=4.19.2'
   follow-redirects@<1.15.4: '>=1.16.3'
   pac-resolver: '>=7.0.1'
-  socks: '>=2.8.10'
+  socks: '>=2.8.11'
   ws: '>=8.22.2'
   brace-expansion@^1: '>=1.1.20 <2'
   brace-expansion@^2: '>=2.1.6 <3'
