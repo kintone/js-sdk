@@ -18,6 +18,7 @@
     "name": "Cybozu, Inc.",
     "url": "https://cybozu.co.jp"
   },
+  "type": "module",
   "main": "dist/src/index.js",
   "types": "index.d.ts",
   "files": [
@@ -29,9 +30,10 @@
   "scripts": {
     "prebuild": "pnpm clean",
     "build": "tsc --build --force",
-    "postbuild": "pnpm gen-dts",
+    "postbuild": "run-s gen-dts gen-cjs-pkg",
     "clean": "rimraf dist",
     "fix": "pnpm lint --fix",
+    "gen-cjs-pkg": "tsx script/write-cjs-pkg.ts",
     "gen-dts": "tsx script/generate-dts.ts",
     "lint": "eslint src --max-warnings 0",
     "start": "pnpm build --watch",
