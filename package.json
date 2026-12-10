@@ -54,5 +54,5 @@
     "typescript": "5.9.3",
     "vitest": "5.1.1"
   },
-  "packageManager": "pnpm@11.28.13"
+  "packageManager": "pnpm@12.23.0"
 }
