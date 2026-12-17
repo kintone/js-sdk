@@ -18,7 +18,7 @@ overrides:
   brace-expansion@^1: '>=1.1.20 <2'
   brace-expansion@^2: '>=2.1.6 <3'
   brace-expansion@^5: '>=5.0.11 <6'
-  js-yaml@^4: '>=4.3.2'
+  js-yaml@^4: '>=4.3.3'
   axios: '>=1.20.0 <2'
   fast-uri: '>=4.1.4 <5'
 
@@ -5221,7 +5221,7 @@ packages:
     engines: {node: '>=20.9.0'}
     hasBin: true
     peerDependencies:
-      js-yaml: '>=4.3.2'
+      js-yaml: '>=4.3.3'
       json5: ^2.2.3
       toml: ^3.0.0 || ^4.0.0 || ^5.0.0
       webpack: ^5.101.0
