@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [10.0.1](https://github.com/kintone/js-sdk/compare/@kintone/dts-gen@10.0.0...@kintone/dts-gen@10.0.1) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** bump axios to 1.22.0 past CVE-2026-139876 ([#4064](https://github.com/kintone/js-sdk/issues/4064)) ([8280aa7](https://github.com/kintone/js-sdk/commit/8280aa7f02df21d4edd3e1d07294b05f704b53ec))
+
 ## [10.0.0](https://github.com/kintone/js-sdk/compare/@kintone/dts-gen@9.0.9...@kintone/dts-gen@10.0.0) (2026-11-10)
 
 
