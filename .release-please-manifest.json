@@ -1,9 +1,9 @@
 {
-  "packages/dts-gen": "10.0.0",
+  "packages/dts-gen": "10.0.1",
   "@kintone/eslint-plugin": "0.0.0",
   "packages/plugin-manifest-validator": "12.0.1",
   "packages/profile-loader": "7.0.0",
-  "packages/rest-api-client": "7.0.1",
+  "packages/rest-api-client": "7.0.2",
   "packages/webpack-plugin-kintone-plugin": "10.0.1",
   "packages/eslint-plugin": "0.2.1"
 }
