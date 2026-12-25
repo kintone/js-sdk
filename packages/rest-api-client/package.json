@@ -63,7 +63,7 @@
   },
   "dependencies": {
     "axios": "1.22.0",
-    "form-data": "4.0.6",
+    "form-data": "4.0.7",
     "js-base64": "3.9.5",
     "mime": "3.0.0",
     "qs": "6.17.0"
